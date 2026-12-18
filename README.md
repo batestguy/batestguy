@@ -72,7 +72,7 @@ I have over ten years of experience in institutional statistics at Abubakar Tafa
 
 #### Off the clock
 
-♟️ Chess, peak 2000+: [Chess.com rapid](https://www.chess.com/member/BayesianRules) and [Lichess blitz](https://lichess.org/@/BayesianRules), as **BayesianRules**.
+♟️ Chess, peak 2000+ in rapid on [Chess.com](https://www.chess.com/member/BayesianRules), as **BayesianRules**.
 
 #### Contact
 
