@@ -1,19 +1,18 @@
 ### Hi, I'm Jerry Zachary Bannister
 
-Statistician, data scientist and MLOps expert in Bauchi, Nigeria. I build uncertainty-aware models and open tools for health, poverty, inclusion, and fintech risk.
+**Applied statistician and data scientist** in Bauchi, Nigeria. I specialise in Bayesian, spatial and causal inference, and I build the tested pipelines and accessible apps that put the results to use, mostly on Nigerian health, poverty, disability and displacement data.
 
-
-I have over ten years of experience in institutional statistics at Abubakar Tafawa Balewa University (ATBU), where I am now a Senior Statistician, supporting National Universities Commission (NUC) reporting, accreditation and Senate decisions.
+I am a Senior Statistician at Abubakar Tafawa Balewa University (ATBU), with over ten years in institutional statistics: National Universities Commission (NUC) returns, accreditation and analyses for Senate. I am a registered statistician (CISON), a PhD student in Statistics, and an author on seven peer-reviewed papers.
 
 #### What I do
 
-- **Bayesian and machine-learning models**, always reported against an honest baseline and with their uncertainty shown.
-- **AI and LLM applications (RAG)**: retrieval measured on held-out question sets, answers that cite their sources and are checked automatically, and an AI judge used alongside human-checked ground truth. Examples: [DRLCA](https://github.com/batestguy/NGOdisabilityRAG) and [CombatFinRiskAfrica](https://github.com/batestguy/CombatFinRiskAfrica).
-- **Causal inference**: causal graphs, synthetic control, event studies and double machine learning, with placebo checks and a clear "cannot tell" when the data fall short. Examples: [Causal Presidents](https://github.com/batestguy/causal-presidents-regime-Naija) and [Curb Cut](https://github.com/batestguy/curb-cut).
-- **MLOps and end-to-end pipelines** on free cloud infrastructure: versioned data and models, drift alerts, tested rollback and recovery, human review, tests and CI. Example: [DTM Sentinel](https://github.com/batestguy/nigeria-idp-drift-monitor).
-- **Accessible apps**: screen-reader-safe layouts, keyboard navigation, voice input and high contrast.
-- **Reproducible research**: raw data to manuscript-ready tables and figures in code, with R, Python and Quarto.
-- **Statistical consultancy and training** through JJMB Data Science Hub.
+- **Bayesian and spatial statistics:** hierarchical models, small-area estimation, change-point detection and survey analysis, in PyMC and R-INLA. See [food insecurity in 774 LGAs](https://github.com/batestguy/food-insecurity-nigeria) and [74 years of rainfall](https://github.com/batestguy/Bayesian-Change-Point-Detection-in-Nigerian-Rainfall-Patterns-A-Hierarchical-Analysis-Climate-Zones).
+- **Causal inference:** causal graphs, synthetic control, event studies and double machine learning, with placebo and sensitivity checks. See [Causal Presidents](https://github.com/batestguy/causal-presidents-regime-Naija) and [Curb Cut](https://github.com/batestguy/curb-cut).
+- **Applied machine learning:** forecasting, risk scoring and text classification, compared with simple baselines on data the model has not seen. See [price intelligence](https://github.com/batestguy/tobacco-price-intelligence) and [CombatFinRiskAfrica](https://github.com/batestguy/CombatFinRiskAfrica).
+- **Language-model apps (RAG):** answers that cite their sources, with retrieval and citations tested. See [Disability Rights Assistant](https://github.com/batestguy/NGOdisabilityRAG).
+- **Data engineering and MLOps:** scheduled data collection, SQL and dbt models, automated tests, model versioning, drift alerts and tested rollback. See [DTM Sentinel](https://github.com/batestguy/nigeria-idp-drift-monitor) and [NaijaDrugWatch](https://github.com/batestguy/NaijaDrugWatch).
+- **Packages and accessible apps:** R packages [studydesignflow](https://github.com/batestguy/studydesignflow) and [bayesdiagrams](https://github.com/batestguy/bayesdiagrams), [disability-access-charts](https://pypi.org/project/disability-access-charts/) on PyPI, and web apps built for keyboard and screen-reader use.
+- **Statistical consulting and training** through JJMB Data Science Hub.
 
 #### Featured projects
 
@@ -47,7 +46,7 @@ I have over ten years of experience in institutional statistics at Abubakar Tafa
 - 🥈 **BSc Statistics, University of Maiduguri (2013):** **2nd best in class** (top 2%)
 - 🏅 **MTN Foundation Scholarship (2009–2012)**, plus a place on the **Dean's List** every year from 2009 to 2012
 - 📜 **Commendation letter** from ATBU's Directorate of Academic Planning (2021)
-- 🏛️ **CISON / NANS** — **Registered Statistician**, member ID 20260732, joined September 2026. All three fees paid; status and membership verified on the portal.
+- 🏛️ **CISON / NANS** — **Registered Statistician**, member ID 20260732, joined September 2026
 
 #### More apps and tools
 
@@ -67,11 +66,21 @@ I have over ten years of experience in institutional statistics at Abubakar Tafa
 
 #### Toolbox
 
-- **Languages:** Python, R, SQL, TypeScript/JavaScript, Kotlin, Excel VBA, PowerShell
-- **Statistics & ML:** PyMC, R-INLA, scikit-learn, XGBoost, LightGBM, TensorFlow/Keras, ONNX Runtime, sherpa-onnx (speech on the phone), SciPy optimisation, spatial, survival & time-series models
-- **Causal inference:** dagitty, ggdag, fixest, pyfixest, DoubleML, sensemakr, Synth, synthdid, gsynth
-- **AI & Apps:** LangChain, LangGraph, FAISS, DeepSeek, Gemini, RapidOCR, FastAPI, Starlette, Streamlit, Jetpack Compose, Capacitor, R Shiny, Gradio, React, Leaflet, Quarto, Tableau, Power BI, Power Query
-- **Data & MLOps:** dbt, DuckDB, PostgreSQL (pgvector), SQLite FTS5, MLflow, Databricks, Evidently, DVC, Pydantic, uv, Git, GitHub Actions, Docker, Playwright + axe, Supabase, Cloudflare Pages, Workers, Durable Objects and D1, Hugging Face Hub, Render
+**Work with most**
+
+- **Languages:** Python, R, SQL
+- **Statistics:** PyMC, ArviZ, R-INLA, sf, spdep, survey, fixest, SciPy
+- **Machine learning:** scikit-learn, XGBoost, LightGBM
+- **Data and automation:** DuckDB, dbt, PostgreSQL, SQLite, Git, GitHub Actions, pytest
+- **Apps and reports:** Streamlit, Quarto, Plotly, ggplot2, Playwright + axe
+
+**Have also built with**
+
+- **Languages:** TypeScript/JavaScript, Kotlin, Excel VBA, Power Query, PowerShell
+- **Causal inference:** dagitty, ggdag, DoubleML, pyfixest, sensemakr, Synth, synthdid, gsynth
+- **Language models and speech:** LangChain, LangGraph, FAISS, pgvector, Hugging Face Transformers, ONNX Runtime, RapidOCR, sherpa-onnx, DeepSeek, Gemini
+- **MLOps and cloud:** MLflow, DVC, Databricks, Evidently, Docker, FastAPI, Pydantic, uv, Cloudflare (Pages, Workers, Durable Objects, D1), Supabase, Render, Hugging Face Hub
+- **Interfaces:** R Shiny, React, Leaflet, Gradio, Jetpack Compose, Capacitor, Tableau, Power BI
 
 #### Off the clock
 
