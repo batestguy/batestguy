@@ -66,7 +66,7 @@ PhD student in Statistics, registered statistician (CISON) and author on seven p
 
 #### Skills and tools
 
-- **AI engineering:** retrieval-augmented generation (RAG), embeddings and hybrid search, multi-agent workflows, citation checks and guardrails, human approval steps, answer evaluation, spending limits, models that run on a phone.<br>*LangChain, LangGraph, FAISS, pgvector, FastEmbed, DeepSeek, Gemini, ONNX Runtime, sherpa-onnx, RapidOCR*
+- **AI engineering:** language-model fine-tuning with LoRA, training search and re-ranking models, retrieval-augmented generation (RAG), embeddings and hybrid search, multi-agent workflows, citation checks and guardrails, human approval steps, answer evaluation, spending limits, models that run on a phone.<br>*Unsloth, Hugging Face Transformers, Sentence Transformers, llama.cpp, LangChain, LangGraph, FAISS, pgvector, FastEmbed, DeepSeek, Gemini, ONNX Runtime, sherpa-onnx, RapidOCR*
 - **Machine learning engineering:** training pipelines, transformer fine-tuning, testing on later data, probability calibration, model versioning, scheduled retraining, drift monitoring, rollback and recovery.<br>*scikit-learn, XGBoost, LightGBM, PyTorch, Hugging Face Transformers, MLflow, DVC, Databricks, Evidently, Docker, FastAPI*
 - **Statistics:** hierarchical Bayesian models, small-area estimation, spatial and survival models, survey analysis, optimisation.<br>*PyMC, ArviZ, R-INLA, sf, spdep, survey, SciPy*
 - **Causal inference:** causal graphs, synthetic control, event studies, double machine learning, sensitivity analysis.<br>*dagitty, ggdag, fixest, DoubleML, pyfixest, sensemakr, Synth, synthdid, gsynth*
