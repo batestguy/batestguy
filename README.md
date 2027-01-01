@@ -64,23 +64,15 @@ PhD student in Statistics, registered statistician (CISON) and author on seven p
 - [Anti-trypanosomal plant extracts](https://github.com/batestguy/comparative-anti-trypanosomal-activity-azadirachta-indica-moringa-oleifera): parses a messy Excel workbook into tidy data and runs block-level non-parametric tests with Holm adjustment through to a Word report. R and Quarto.
 - [Non-O157 *E. coli* in fermented milk](https://github.com/batestguy/nono-analysis): prevalence with 95% CIs, ANOVA and antibiotic-susceptibility profiles for 200 isolates.
 
-#### Toolbox
+#### Skills and tools
 
-**Work with most**
-
-- **Languages:** Python, R, SQL
-- **Statistics:** PyMC, ArviZ, R-INLA, sf, spdep, survey, fixest, SciPy
-- **Machine learning:** scikit-learn, XGBoost, LightGBM
-- **Data and automation:** DuckDB, dbt, PostgreSQL, SQLite, Git, GitHub Actions, pytest
-- **Apps and reports:** Streamlit, Quarto, Plotly, ggplot2, Playwright + axe
-
-**Have also built with**
-
-- **Languages:** TypeScript/JavaScript, Kotlin, Excel VBA, Power Query, PowerShell
-- **Causal inference:** dagitty, ggdag, DoubleML, pyfixest, sensemakr, Synth, synthdid, gsynth
-- **Language models and speech:** LangChain, LangGraph, FAISS, pgvector, Hugging Face Transformers, ONNX Runtime, RapidOCR, sherpa-onnx, DeepSeek, Gemini
-- **MLOps and cloud:** MLflow, DVC, Databricks, Evidently, Docker, FastAPI, Pydantic, uv, Cloudflare (Pages, Workers, Durable Objects, D1), Supabase, Render, Hugging Face Hub
-- **Interfaces:** R Shiny, React, Leaflet, Gradio, Jetpack Compose, Capacitor, Tableau, Power BI
+- **AI engineering:** retrieval-augmented generation (RAG), embeddings and hybrid search, multi-agent workflows, citation checks and guardrails, human approval steps, answer evaluation, spending limits, models that run on a phone.<br>*LangChain, LangGraph, FAISS, pgvector, FastEmbed, DeepSeek, Gemini, ONNX Runtime, sherpa-onnx, RapidOCR*
+- **Machine learning engineering:** training pipelines, transformer fine-tuning, testing on later data, probability calibration, model versioning, scheduled retraining, drift monitoring, rollback and recovery.<br>*scikit-learn, XGBoost, LightGBM, PyTorch, Hugging Face Transformers, MLflow, DVC, Databricks, Evidently, Docker, FastAPI*
+- **Statistics:** hierarchical Bayesian models, small-area estimation, spatial and survival models, survey analysis, optimisation.<br>*PyMC, ArviZ, R-INLA, sf, spdep, survey, SciPy*
+- **Causal inference:** causal graphs, synthetic control, event studies, double machine learning, sensitivity analysis.<br>*dagitty, ggdag, fixest, DoubleML, pyfixest, sensemakr, Synth, synthdid, gsynth*
+- **Data engineering:** scheduled collection, data checks, record matching, testing and automated releases.<br>*SQL, dbt, DuckDB, PostgreSQL, SQLite, Pydantic, pytest, GitHub Actions, uv, Cloudflare, Supabase, Render*
+- **Apps and reporting:** accessible web and phone apps, dashboards, reproducible reports.<br>*Streamlit, R Shiny, Gradio, React, Leaflet, Plotly, ggplot2, Quarto, Playwright + axe, Jetpack Compose, Capacitor, Tableau, Power BI*
+- **Languages:** Python, R and SQL most of the time; also TypeScript/JavaScript, Kotlin, Excel VBA, Power Query and PowerShell
 
 #### Off the clock
 
