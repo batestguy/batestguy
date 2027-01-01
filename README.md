@@ -41,7 +41,7 @@ PhD student in Statistics, registered statistician (CISON) and author on seven p
 
 #### Education and honours
 
-- 🎓 **PhD Statistics (ongoing), 2027–:** hybrid Bayesian deep learning for spatio-temporal risk forecasting
+- 🎓 **PhD Statistics, 2026 (ongoing)**
 - 🥇 **MSc Statistics, ATBU (2024):** **Best in class** (top 1%)
 - 🥈 **BSc Statistics, University of Maiduguri (2013):** **2nd best in class** (top 2%)
 - 🏅 **MTN Foundation Scholarship (2009–2012)**, plus a place on the **Dean's List** every year from 2009 to 2012
