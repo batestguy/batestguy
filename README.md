@@ -41,7 +41,7 @@ Senior Statistician at Abubakar Tafawa Balewa University (ATBU), with over ten y
 
 #### Education and honours
 
-- 🎓 **PhD Statistics, ATBU (2026–present):** in progress; hybrid Bayesian deep learning for spatio-temporal risk forecasting
+- 🎓 **PhD Statistics (ongoing), 2027–:** hybrid Bayesian deep learning for spatio-temporal risk forecasting
 - 🥇 **MSc Statistics, ATBU (2024):** **Best in class** (top 1%)
 - 🥈 **BSc Statistics, University of Maiduguri (2013):** **2nd best in class** (top 2%)
 - 🏅 **MTN Foundation Scholarship (2009–2012)**, plus a place on the **Dean's List** every year from 2009 to 2012
