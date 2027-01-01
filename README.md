@@ -77,7 +77,7 @@ PhD student in Statistics, registered statistician (CISON) and author on seven p
 
 #### Off the clock
 
-♟️ Chess, peak 2000+ in rapid on [Chess.com](https://www.chess.com/member/BayesianRules), as **BayesianRules**.
+♟️ Chess, peak 2000+ in rapid on Chess.com ([setseed1993](https://www.chess.com/member/setseed1993)) and in blitz on Lichess ([BayesianRules](https://lichess.org/@/BayesianRules)).
 
 #### Contact
 
