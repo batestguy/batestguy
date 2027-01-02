@@ -1,6 +1,6 @@
 ### Hi, I'm Jerry Zachary Bannister
 
-**Applied statistician, data scientist and AI/ML engineer** in Bauchi, Nigeria. I specialise in Bayesian, spatial and causal inference, and I build the models, AI assistants and pipelines that put the results to use, mostly on Nigerian health, poverty, disability and displacement data.
+**Applied statistician, data scientist and AI/ML engineer** in Bauchi, Nigeria. I specialise in Bayesian, spatial and causal inference, and I build the models, AI assistants and pipelines that put the results to use.
 
 PhD student in Statistics, registered statistician (CISON) and author on seven peer-reviewed papers. I work as a Senior Statistician at Abubakar Tafawa Balewa University (ATBU), with over ten years' experience.
 
